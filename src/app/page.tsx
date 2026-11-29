@@ -7,7 +7,7 @@ import {
   Sparkles,
   Award,
 } from "lucide-react";
-import HeroVideo from "@/components/HeroVideo";
+import HeroCover from "@/components/HeroCover";
 import Reveal from "@/components/Reveal";
 
 const WHATSAPP_NUMBER = "17329551883";
@@ -85,17 +85,14 @@ const FEATURES = [
 export default function HomePage() {
   return (
     <main className="min-h-screen bg-neutral-950">
-      <HeroVideo
+      <HeroCover
         name="Bijalsangnaach"
         subtitle="National Award-Winning International Kathak Performer & Academy"
         ctaHref="/about"
         ctaLabel="Know More"
-        mobileClip={{ src: "/videos/hero/mobile.mp4", poster: "/videos/hero/mobile-poster.jpg" }}
-        desktopClips={[
-          { src: "/videos/hero/panel-1.mp4", poster: "/videos/hero/panel-1-poster.jpg" },
-          { src: "/videos/hero/panel-2.mp4", poster: "/videos/hero/panel-2-poster.jpg" },
-          { src: "/videos/hero/panel-3.mp4", poster: "/videos/hero/panel-3-poster.jpg" },
-        ]}
+        videoSrc="/videos/hero/cover.mp4"
+        poster="/videos/hero/cover-poster.jpg"
+        backdropSrc="/videos/hero/cover-bg.mp4"
       />
 
       {/* NEW BATCHES BANNER */}
