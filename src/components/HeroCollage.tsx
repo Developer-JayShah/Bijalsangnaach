@@ -226,9 +226,6 @@ function ReelCard({
         />
       )}
       <div className="pointer-events-none absolute inset-0 ring-1 ring-inset ring-white/10" />
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-3">
-        <p className="text-[11px] font-medium tracking-wide text-white/90">Kathak in motion</p>
-      </div>
     </div>
   );
 }
