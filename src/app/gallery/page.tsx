@@ -133,9 +133,6 @@ export default function GalleryPage() {
                 />
               </div>
 
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-3">
-                <p className="text-xs text-white/80">{item.category}</p>
-              </div>
             </button>
           ))}
         </div>
@@ -162,8 +159,7 @@ export default function GalleryPage() {
               />
             </div>
 
-            <div className="flex items-center justify-between px-4 py-3 text-sm text-white/80">
-              <span>{open.category}</span>
+            <div className="flex items-center justify-end px-4 py-3 text-sm text-white/80">
               <button
                 onClick={() => setOpen(null)}
                 className="rounded-full border border-white/10 bg-white/5 px-3 py-1 hover:bg-white/10"
