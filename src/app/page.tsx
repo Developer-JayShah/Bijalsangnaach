@@ -7,7 +7,8 @@ import {
   Sparkles,
   Award,
 } from "lucide-react";
-import HeroCollage from "@/components/HeroCollage";
+import HeroVideo from "@/components/HeroVideo";
+import Reveal from "@/components/Reveal";
 
 const WHATSAPP_NUMBER = "17329551883";
 const whatsappLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
@@ -84,31 +85,21 @@ const FEATURES = [
 export default function HomePage() {
   return (
     <main className="min-h-screen bg-neutral-950">
-      <HeroCollage
+      <HeroVideo
         name="Bijalsangnaach"
         subtitle="National Award-Winning International Kathak Performer & Academy"
         ctaHref="/about"
         ctaLabel="Know More"
-        whatsappHref={whatsappLink}
-        reelSrc="/videos/hero-reel.mp4"
-        reelPoster="/videos/hero-reel-poster.jpg"
-        images={[
-          "/collage/b1.jpg",
-          "/collage/b2.jpeg",
-          "/collage/b3.jpeg",
-          "/collage/b5.jpeg",
-          "/collage/b6.jpeg",
-          "/collage/b8.jpeg",
-          "/collage/b9.jpeg",
-          "/collage/b10.jpeg",
-          "/collage/b11.jpeg",
-          "/collage/b12.jpeg",
-          "/collage/b13.jpeg",
-          "/collage/b14.jpeg",
+        mobileClip={{ src: "/videos/hero/mobile.mp4", poster: "/videos/hero/mobile-poster.jpg" }}
+        desktopClips={[
+          { src: "/videos/hero/panel-1.mp4", poster: "/videos/hero/panel-1-poster.jpg" },
+          { src: "/videos/hero/panel-2.mp4", poster: "/videos/hero/panel-2-poster.jpg" },
+          { src: "/videos/hero/panel-3.mp4", poster: "/videos/hero/panel-3-poster.jpg" },
         ]}
       />
 
       {/* NEW BATCHES BANNER */}
+      <Reveal>
       <section className="border-y border-amber-300/15 bg-gradient-to-b from-amber-300/[0.06] to-transparent">
         <div className="mx-auto max-w-6xl px-4 py-16 md:px-6 md:py-20">
           <div className="text-center">
@@ -153,8 +144,10 @@ export default function HomePage() {
           </p>
         </div>
       </section>
+      </Reveal>
 
       {/* CREDENTIALS STRIP */}
+      <Reveal>
       <section className="border-b border-white/10 bg-black/40">
         <div className="mx-auto max-w-6xl px-4 py-8 md:px-6">
           <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-center text-xs text-neutral-300 sm:text-sm">
@@ -167,8 +160,10 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      </Reveal>
 
       {/* WHY TRAIN WITH US */}
+      <Reveal>
       <section className="mx-auto max-w-6xl px-4 py-20 md:px-6">
         <div className="text-center">
           <p className="text-xs uppercase tracking-[0.3em] text-amber-200/80">
@@ -194,8 +189,10 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+      </Reveal>
 
       {/* TESTIMONIALS */}
+      <Reveal>
       <section className="border-t border-white/10 bg-black/30">
         <div className="mx-auto max-w-6xl px-4 py-20 md:px-6">
           <div className="text-center">
@@ -225,8 +222,10 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      </Reveal>
 
       {/* FINAL CTA */}
+      <Reveal>
       <section className="mx-auto max-w-6xl px-4 pb-24 md:px-6">
         <div className="rounded-3xl border border-amber-300/20 bg-gradient-to-br from-amber-300/10 via-white/5 to-transparent p-8 text-center md:p-14">
           <h2 className="font-serif text-2xl md:text-4xl">
@@ -252,6 +251,7 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      </Reveal>
     </main>
   );
 }
