@@ -13,7 +13,8 @@ type Props = {
 /**
  * Video with a custom cover photo. The cover shows the full photo (never
  * cropped) with a blurred copy of itself filling the sides. The video plays
- * in full inside the same box. Clicking play hides the cover and starts it.
+ * in full inside the same box on plain dark sides. Clicking play hides the
+ * cover and starts it.
  */
 export default function CoverVideo({ src, cover, coverAlt }: Props) {
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -38,9 +39,7 @@ export default function CoverVideo({ src, cover, coverAlt }: Props) {
 
   return (
     <div className="relative aspect-[4/5] max-h-[80vh] w-full overflow-hidden bg-black">
-      {/* Blurred sides behind the video too, instead of black bars */}
-      {blurred}
-
+      {/* Plain dark sides while the video plays; the blur is only on the cover */}
       <video
         ref={videoRef}
         className="absolute inset-0 h-full w-full object-contain"
