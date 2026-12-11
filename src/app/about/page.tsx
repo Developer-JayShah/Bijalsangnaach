@@ -32,22 +32,40 @@ const whatsappLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent
 )}`;
 
 
+const BANNER_PHOTOS = [
+  { src: "/collage/b1.jpg", alt: "Bijal performing Kathak on stage", position: "center 25%" },
+  { src: "/photos/bijal-seated.jpg", alt: "Bijal Barot seated in a red Kathak costume", position: "center 30%" },
+  { src: "/photos/bijal-bw.jpg", alt: "Bijal Barot mid-spin, black and white", position: "center 30%" },
+  { src: "/photos/performance-poster.jpg", alt: "Bijal Barot twirling in a red Kathak costume", position: "center 25%" },
+  { src: "/collage/b17.jpg", alt: "Bijal performing Kathak at a festival", position: "center 25%" },
+];
+
 export default function AboutPage() {
   return (
     <main className="min-h-screen bg-black text-white">
       {/* TOP BANNER */}
-<section className="relative h-[420px] w-full overflow-hidden">
-  <Image
-    src="/collage/b4.jpeg" // ⬅️ change this to the number you liked
-    alt="Bijal performing Kathak"
-    fill
-    priority
-    sizes="100vw"
-    className="object-cover"
-    style={{ objectPosition: "center 20%" }}
-  />
+<section className="relative h-[420px] w-full overflow-hidden md:h-[480px]">
+  {/* Photo strip: 5 photos on desktop, middle 3 on mobile */}
+  <div className="absolute inset-x-0 bottom-0 top-16 grid grid-cols-3 gap-[2px] bg-black md:grid-cols-5">
+    {BANNER_PHOTOS.map((p, i) => (
+      <div
+        key={p.src}
+        className={`relative ${i === 0 || i === BANNER_PHOTOS.length - 1 ? "hidden md:block" : ""}`}
+      >
+        <Image
+          src={p.src}
+          alt={p.alt}
+          fill
+          priority
+          sizes="(min-width: 768px) 20vw, 34vw"
+          className="object-cover"
+          style={{ objectPosition: p.position }}
+        />
+      </div>
+    ))}
+  </div>
   {/* darker gradient so text is readable */}
-  <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/40 to-black/80" />
+  <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/35 to-black/90" />
 
   <div className="relative z-10 flex h-full items-end">
     <div className="mx-auto flex w-full max-w-6xl flex-col gap-4 px-4 pb-8 md:px-6">
@@ -131,8 +149,8 @@ export default function AboutPage() {
   <div className="flex flex-col gap-6 md:flex-row">
     <div className="relative mx-auto h-[420px] w-full max-w-[300px] flex-shrink-0 overflow-hidden rounded-2xl border border-white/10 md:mx-0 md:w-72">
       <Image
-        src="/collage/about-me-performance.png"
-        alt="Bijal Barot performing Kathak on stage"
+        src="/photos/bijal-portrait.jpg"
+        alt="Bijal Barot in a red Kathak costume, smiling"
         fill
         sizes="(min-width: 768px) 288px, 300px"
         className="object-cover"

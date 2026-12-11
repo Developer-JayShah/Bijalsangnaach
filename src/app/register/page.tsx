@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 
 type Gender = "Male" | "Female" | "Other";
@@ -321,6 +322,26 @@ Heard from: ${heardLine}`;
 
           {/* RIGHT SIDEBAR */}
           <div className="space-y-6">
+            <div
+              className="relative mx-auto aspect-[4/5] w-full max-w-[360px]"
+              style={{
+                maskImage:
+                      "linear-gradient(to right, transparent, #000 22%, #000 78%, transparent), linear-gradient(to bottom, transparent, #000 15%, #000 80%, transparent)",
+                    WebkitMaskImage:
+                      "linear-gradient(to right, transparent, #000 22%, #000 78%, transparent), linear-gradient(to bottom, transparent, #000 15%, #000 80%, transparent)",
+                    maskComposite: "intersect",
+                    WebkitMaskComposite: "source-in",
+              }}
+            >
+              <Image
+                src="/photos/bijal-invite.jpg"
+                alt="Bijal Barot smiling and pointing, inviting you to join"
+                fill
+                sizes="(min-width: 1024px) 360px, 100vw"
+                className="object-cover"
+                style={{ objectPosition: "center 20%" }}
+              />
+            </div>
             <Card title="Need help?">
               <p className="text-sm text-neutral-300">
                 If you have questions before registering, submit this form and we will message you.

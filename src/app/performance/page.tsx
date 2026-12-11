@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import CoverVideo from "@/components/CoverVideo";
 
 export const metadata: Metadata = {
   title: "Performances",
@@ -52,7 +53,7 @@ export default function PerformancesPage() {
   // ✅ MAIN HERO VIDEO (your current 1 video)
   // Put your current video file here:
   const heroVideoSrc = "/videos/performance-1.MP4"; // <-- CHANGE THIS
-  const heroPoster = "/collage/b17.jpg"; // optional fallback image
+  const heroPoster = "/photos/performance-poster.jpg"; // video thumbnail
 
   return (
     <main className="min-h-screen bg-neutral-950 text-neutral-100">
@@ -94,18 +95,11 @@ export default function PerformancesPage() {
         <section className="grid gap-6 lg:grid-cols-[1.6fr_0.9fr]">
           {/* Video */}
           <div className="rounded-2xl border border-white/10 bg-neutral-900/30 overflow-hidden">
-            <div className="relative w-full max-h-[80vh] bg-black flex items-center justify-center">
-              <video
-                className="h-full w-full object-contain"
-                controls
-                playsInline
-                preload="metadata"
-                poster={heroPoster}
-              >
-                <source src={heroVideoSrc} type="video/mp4" />
-                Your browser does not support the video tag.
-              </video>
-            </div>
+            <CoverVideo
+              src={heroVideoSrc}
+              cover={heroPoster}
+              coverAlt="Bijal Barot twirling in a red Kathak costume"
+            />
 
             <div className="p-5 md:p-6">
               <h2 className="font-serif text-2xl">Featured Performance</h2>
