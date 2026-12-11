@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 const WHATSAPP_NUMBER = "17329551883";
 const whatsappLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-  "Hi! I'd like to enquire about Bijalsangnaach Kathak classes."
+  "Hi! I'd like to enquire about Bijalsangkathak classes."
 )}`;
 
 const BATCH_HIGHLIGHTS = [
@@ -29,7 +29,7 @@ export default function ClassesPage() {
         {/* Header */}
         <div className="mb-10">
           <p className="text-xs tracking-[0.25em] text-amber-200/70">
-            BIJALSANGNAACH • CLASSES
+            BIJALSANGKATHAK • CLASSES
           </p>
           <h1 className="mt-3 font-serif text-5xl leading-[1.05]">
             Online &amp; In-Person Kathak Classes

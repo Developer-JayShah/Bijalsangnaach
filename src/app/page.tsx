@@ -12,7 +12,7 @@ import Reveal from "@/components/Reveal";
 
 const WHATSAPP_NUMBER = "17329551883";
 const whatsappLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-  "Hi! I'd like to enquire about Bijalsangnaach Kathak classes."
+  "Hi! I'd like to enquire about Bijalsangkathak classes."
 )}`;
 
 const BATCH_HIGHLIGHTS = [
@@ -86,7 +86,7 @@ export default function HomePage() {
   return (
     <main className="min-h-screen bg-neutral-950">
       <HeroCover
-        name="Bijalsangnaach"
+        name="Bijalsangkathak"
         subtitle="National Award-Winning International Kathak Performer & Academy"
         ctaHref="/about"
         ctaLabel="Know More"
@@ -164,7 +164,7 @@ export default function HomePage() {
       <section className="mx-auto max-w-6xl px-4 py-20 md:px-6">
         <div className="text-center">
           <p className="text-xs uppercase tracking-[0.3em] text-amber-200/80">
-            Why Bijalsangnaach
+            Why Bijalsangkathak
           </p>
           <h2 className="mt-3 font-serif text-3xl md:text-4xl">
             Classical Training, Personally Guided

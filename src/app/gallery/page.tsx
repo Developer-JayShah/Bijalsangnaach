@@ -84,7 +84,7 @@ export default function GalleryPage() {
         {/* Header */}
         <div className="mb-8">
           <p className="text-xs tracking-[0.25em] text-amber-200/80">
-            BIJALSANGNAACH • GALLERY
+            BIJALSANGKATHAK • GALLERY
           </p>
           <h1 className="mt-3 font-serif text-4xl md:text-5xl">Gallery</h1>
           <p className="mt-3 max-w-2xl text-neutral-300">

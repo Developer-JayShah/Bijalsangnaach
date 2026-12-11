@@ -60,14 +60,14 @@ ${form.message.trim()}`;
   }
 
   const whatsappLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-    "Hi! I would like to enquire about Bijalsangnaach Kathak classes."
+    "Hi! I would like to enquire about Bijalsangkathak classes."
   )}`;
 
   return (
     <main className="min-h-screen bg-neutral-950 text-neutral-100">
       <div className="mx-auto max-w-5xl px-4 pt-28 pb-14">
         <p className="text-xs tracking-[0.25em] text-amber-200/80">
-          BIJALSANGNAACH • CONTACT
+          BIJALSANGKATHAK • CONTACT
         </p>
         <h1 className="mt-3 font-serif text-4xl md:text-5xl">Contact</h1>
         <p className="mt-3 max-w-2xl text-neutral-300">

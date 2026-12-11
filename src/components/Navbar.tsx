@@ -24,7 +24,7 @@ export default function Navbar() {
         <Link href="/" className="flex items-center gap-2.5" onClick={() => setOpen(false)}>
           <Image
             src="/logo.png"
-            alt="Bijalsangnaach logo"
+            alt="Bijalsangkathak logo"
             width={40}
             height={40}
             className="rounded-full"
@@ -32,7 +32,7 @@ export default function Navbar() {
           />
 
           <div className="leading-tight">
-            <p className="font-serif font-semibold tracking-wide">Bijalsangnaach</p>
+            <p className="font-serif font-semibold tracking-wide">Bijalsangkathak</p>
             <p className="text-[11px] text-neutral-300">
               Kathak • Training • Performances
             </p>

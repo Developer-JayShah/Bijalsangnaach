@@ -2,7 +2,7 @@ import { Facebook, Instagram, Youtube, Mail, Link2 } from "lucide-react";
 
 const WHATSAPP_NUMBER = "17329551883";
 const whatsappLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-  "Hi! I'd like to enquire about Bijalsangnaach Kathak classes."
+  "Hi! I'd like to enquire about Bijalsangkathak classes."
 )}`;
 
 function WhatsAppIcon({ className }: { className?: string }) {
@@ -52,7 +52,7 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-4 py-8 md:px-6">
         <div className="flex flex-col items-center gap-4 text-center sm:flex-row sm:justify-between sm:text-left">
           <p className="text-sm text-neutral-300">
-            Bijalsangnaach — Kathak Academy · New Jersey, USA & Online
+            Bijalsangkathak — Kathak Academy · New Jersey, USA & Online
           </p>
 
           <div className="flex items-center gap-4">
@@ -74,7 +74,7 @@ export default function Footer() {
           </div>
         </div>
         <p className="mt-6 text-center text-xs text-neutral-500">
-          © {new Date().getFullYear()} Bijalsangnaach. All rights reserved.
+          © {new Date().getFullYear()} Bijalsangkathak. All rights reserved.
         </p>
       </div>
     </footer>

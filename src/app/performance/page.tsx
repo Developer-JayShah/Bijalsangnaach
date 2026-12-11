@@ -5,7 +5,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Performances",
   description:
-    "Watch Bijalsangnaach's Kathak performances and book a custom performance for weddings, festivals, and cultural events.",
+    "Watch Bijalsangkathak's Kathak performances and book a custom performance for weddings, festivals, and cultural events.",
 };
 
 type Performance = {
@@ -61,7 +61,7 @@ export default function PerformancesPage() {
         {/* HEADER */}
         <div className="mb-10">
           <p className="text-xs tracking-[0.25em] text-amber-200/80">
-            BIJALSANGNAACH • PERFORMANCES
+            BIJALSANGKATHAK • PERFORMANCES
           </p>
 
           <div className="mt-3 flex flex-col gap-5 md:flex-row md:items-end md:justify-between">

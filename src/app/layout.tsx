@@ -12,7 +12,7 @@ const playfair = Playfair_Display({
   variable: "--font-playfair",
 });
 
-const SITE_TITLE = "Bijalsangnaach — Kathak Academy";
+const SITE_TITLE = "Bijalsangkathak — Kathak Academy";
 const SITE_DESCRIPTION =
   "National award-winning Kathak performer and academy based in New Jersey, USA. In-person classes in NJ and online classes worldwide.";
 const OG_IMAGE = "/collage/b17.jpg";
@@ -21,13 +21,13 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://bijalsangnaach.vercel.app"),
   title: {
     default: SITE_TITLE,
-    template: "%s | Bijalsangnaach",
+    template: "%s | Bijalsangkathak",
   },
   description: SITE_DESCRIPTION,
   openGraph: {
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
-    siteName: "Bijalsangnaach",
+    siteName: "Bijalsangkathak",
     type: "website",
     images: [
       {
@@ -52,7 +52,7 @@ const JSON_LD = {
     {
       "@type": ["LocalBusiness", "EducationalOrganization"],
       "@id": "https://bijalsangnaach.vercel.app/#organization",
-      name: "Bijalsangnaach Kathak Academy",
+      name: "Bijalsangkathak Academy",
       description: SITE_DESCRIPTION,
       url: "https://bijalsangnaach.vercel.app",
       image: "https://bijalsangnaach.vercel.app/collage/b17.jpg",
