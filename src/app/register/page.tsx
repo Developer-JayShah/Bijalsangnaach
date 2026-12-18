@@ -3,8 +3,8 @@
 import Image from "next/image";
 import { useState } from "react";
 
-type Gender = "Male" | "Female" | "Other";
-type Level = "Beginner" | "Intermediate" | "Advance";
+type Gender = "" | "Male" | "Female" | "Other";
+type Level = "Beginner" | "Intermediate" | "Advanced";
 
 type FormState = {
   name: string;
@@ -23,7 +23,7 @@ type FormState = {
   goals: string;
   background: string;
 
-  heard: string[]; // Instagram, Facebook, Friends/Family, Other
+  heard: string[]; // Instagram, Facebook, YouTube, Google Search, Friends/Family, Other
   heardOther: string;
 };
 
@@ -31,7 +31,7 @@ const initialState: FormState = {
   name: "",
   age: "",
   dob: "",
-  gender: "Male",
+  gender: "",
   genderOther: "",
 
   whatsapp: "",
@@ -83,6 +83,7 @@ export default function RegisterPage() {
     if (!/^\S+@\S+\.\S+$/.test(form.email.trim())) return "Please enter a valid email.";
     if (!form.country.trim()) return "Please enter your country.";
     if (!form.state.trim()) return "Please enter your state / province.";
+    if (!form.gender) return "Please select a gender.";
     if (isOtherGender && !form.genderOther.trim()) return "Please specify gender.";
     if (isHeardOther && !form.heardOther.trim()) return "Please specify how you heard about us.";
     return "";
@@ -141,12 +142,13 @@ Heard from: ${heardLine}`;
       <div className="mx-auto max-w-5xl px-4 pb-14">
         <div className="mb-10">
           <p className="text-xs tracking-[0.25em] text-amber-200/80">
-            BIJALSANGKATHAK • REGISTRATION
+            BIJAL SANG KATHAK • REGISTRATION
           </p>
           <h1 className="mt-3 font-serif text-4xl md:text-5xl">Register / Enquire</h1>
           <p className="mt-3 max-w-2xl text-neutral-300">
-            Online Kathak classes (Beginner / Intermediate / Advance). After you submit,
-            you’ll receive a confirmation and we’ll reach out personally.
+            Online &amp; in-person Kathak classes (Beginner / Intermediate / Advanced). After you
+            submit, WhatsApp will open with your details — just press send and we’ll reach out
+            personally.
           </p>
         </div>
 
@@ -187,8 +189,9 @@ Heard from: ${heardLine}`;
                   value={form.gender}
                   onChange={(e) => update("gender", e.target.value as Gender)}
                   options={[
-                    { value: "Male", label: "Male" },
+                    { value: "", label: "Select…" },
                     { value: "Female", label: "Female" },
+                    { value: "Male", label: "Male" },
                     { value: "Other", label: "Other" },
                   ]}
                 />
@@ -243,7 +246,7 @@ Heard from: ${heardLine}`;
                   options={[
                     { value: "Beginner", label: "Beginner" },
                     { value: "Intermediate", label: "Intermediate" },
-                    { value: "Advance", label: "Advance" },
+                    { value: "Advanced", label: "Advanced" },
                   ]}
                 />
               </Field>
@@ -267,10 +270,10 @@ Heard from: ${heardLine}`;
 
             <div className="mt-7">
               <p className="mb-3 text-sm font-medium text-neutral-200">
-                How did you hear about our Kathak Classes?
+                How did you hear about our Kathak classes?
               </p>
               <div className="grid gap-3 sm:grid-cols-2">
-                {["Instagram", "Facebook", "Friends / Family", "Other"].map((item) => (
+                {["Instagram", "Facebook", "YouTube", "Google Search", "Friends / Family", "Other"].map((item) => (
                   <label
                     key={item}
                     className="flex items-center gap-3 rounded-xl border border-neutral-800 bg-neutral-950/40 px-4 py-3 text-sm"

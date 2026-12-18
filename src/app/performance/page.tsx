@@ -6,7 +6,7 @@ import CoverVideo from "@/components/CoverVideo";
 export const metadata: Metadata = {
   title: "Performances",
   description:
-    "Watch Bijalsangkathak's Kathak performances and book a custom performance for weddings, festivals, and cultural events.",
+    "Watch Bijal Barot's Kathak performances — from national festivals in India to stages across the USA — and learn Kathak or wedding choreography with Bijal Sang Kathak.",
 };
 
 type Performance = {
@@ -21,30 +21,24 @@ type Performance = {
 
 const performances: Performance[] = [
   {
-    title: "Stage Performance Showcase",
-    date: "2025",
-    location: "New Jersey, USA",
+    title: "On the National Stage",
     description:
-      "A high-energy Kathak performance showcasing graceful chakkars, expressive abhinaya, and powerful footwork.",
-    highlights: ["Kathak choreography", "Stage presence", "Classical rhythm"],
-    // OPTIONAL: if you want a second video here
-    videoSrc: "/videos/performance-2.mp4",
+      "Classical Kathak at national cultural festivals across India, including the Unity in Diversity Festival — graceful chakkars, expressive abhinaya, and powerful footwork.",
+    highlights: ["Classical Kathak", "Stage presence", "Rhythm & footwork"],
     poster: "/collage/b10.jpeg",
   },
   {
-    title: "Cultural Festival Performance",
-    date: "2024",
-    location: "Community Event",
+    title: "Festivals & Celebrations",
     description:
-      "A vibrant performance blending traditional Kathak elements with audience-friendly storytelling.",
-    highlights: ["Festival performance", "Audience engagement", "Traditional presentation"],
+      "Vibrant performances at cultural festivals and community celebrations, blending traditional Kathak with audience-friendly storytelling.",
+    highlights: ["Festivals", "Folk & classical", "Community events"],
     poster: "/collage/b12.jpeg",
   },
   {
-    title: "Special Event / Private Booking",
+    title: "Expression & Storytelling",
     description:
-      "Available for weddings, cultural programs, school events, and special occasions. Custom themes possible.",
-    highlights: ["Custom choreography", "Solo / group options", "Professional presentation"],
+      "Bringing classical stories to life through abhinaya — from Krishna-Leela productions to dance-dramas on stages across India.",
+    highlights: ["Abhinaya", "Dance-drama", "Storytelling"],
     poster: "/collage/b14.jpeg",
   },
 ];
@@ -52,7 +46,7 @@ const performances: Performance[] = [
 export default function PerformancesPage() {
   // ✅ MAIN HERO VIDEO (your current 1 video)
   // Put your current video file here:
-  const heroVideoSrc = "/videos/performance-1.MP4"; // <-- CHANGE THIS
+  const heroVideoSrc = "/videos/performance-1.MP4";
   const heroPoster = "/photos/performance-poster.jpg"; // video thumbnail
 
   return (
@@ -62,30 +56,31 @@ export default function PerformancesPage() {
         {/* HEADER */}
         <div className="mb-10">
           <p className="text-xs tracking-[0.25em] text-amber-200/80">
-            BIJALSANGKATHAK • PERFORMANCES
+            BIJAL SANG KATHAK • PERFORMANCES
           </p>
 
           <div className="mt-3 flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
             <div>
               <h1 className="font-serif text-4xl md:text-5xl">Performances</h1>
               <p className="mt-3 max-w-2xl text-neutral-300">
-                Explore selected stage performances and booking options. For cultural events,
-                weddings, festivals, and special programs — we can tailor the performance to your event.
+                A glimpse of Bijal&apos;s stage performances — from national festivals in India to
+                cultural stages across the USA. Inspired? Join a class, or have Bijal choreograph a
+                dance for your wedding or event.
               </p>
             </div>
 
             <div className="flex flex-wrap gap-3">
               <Link
-                href="/contact"
+                href="/register"
                 className="rounded-full bg-amber-300 px-5 py-2.5 font-semibold text-neutral-900 hover:bg-amber-200 transition"
               >
-                Book a Performance
+                Register for Classes
               </Link>
               <Link
-                href="/register"
+                href="/contact"
                 className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 font-semibold text-white hover:bg-white/10 transition"
               >
-                Register for Classes
+                Wedding &amp; Event Choreography
               </Link>
             </div>
           </div>
@@ -105,34 +100,33 @@ export default function PerformancesPage() {
               <h2 className="font-serif text-2xl">Featured Performance</h2>
               <p className="mt-2 text-sm text-neutral-300">
                 A featured stage moment capturing the energy, rhythm, and elegance of Kathak.
-                For bookings, share your event date, location, and theme preference.
               </p>
 
               <div className="mt-4 flex flex-wrap gap-2">
-                <Badge>Solo / Group</Badge>
-                <Badge>Festivals</Badge>
-                <Badge>Weddings</Badge>
-                <Badge>Cultural Programs</Badge>
+                <Badge>Classical Kathak</Badge>
+                <Badge>Jaipur Gharana</Badge>
+                <Badge>Chakkars</Badge>
+                <Badge>Footwork</Badge>
               </div>
             </div>
           </div>
 
           {/* Booking card */}
           <div className="space-y-6">
-            <Card title="Performance Booking">
+            <Card title="Learn Kathak with Bijal">
               <ul className="space-y-2 text-sm text-neutral-300">
-                <li>• Event type: Festival / Wedding / Cultural / School / Private</li>
-                <li>• Location: USA / India / International (online possible)</li>
-                <li>• Duration: 5–45 minutes (custom)</li>
-                <li>• Theme: Traditional / Storytelling / Fusion (optional)</li>
+                <li>• Beginner, Intermediate &amp; Advanced levels</li>
+                <li>• In-person in New Jersey &amp; online worldwide</li>
+                <li>• Classes for kids, teens &amp; adults</li>
+                <li>• Optional exams &amp; performance opportunities</li>
               </ul>
 
               <div className="mt-5 flex flex-col gap-3">
                 <Link
-                  href="/contact"
+                  href="/register"
                   className="rounded-xl bg-amber-300 px-4 py-3 text-center font-semibold text-neutral-900 hover:bg-amber-200 transition"
                 >
-                  Contact for Booking
+                  Register / Enquire
                 </Link>
 
                 <p className="text-xs text-neutral-400">
@@ -141,13 +135,21 @@ export default function PerformancesPage() {
               </div>
             </Card>
 
-            <Card title="What you’ll get">
+            <Card title="Wedding &amp; Event Choreography">
               <ul className="space-y-2 text-sm text-neutral-300">
-                <li>• Professional choreography and presentation</li>
-                <li>• Flexible event-friendly performance formats</li>
-                <li>• High-energy footwork + graceful movement</li>
-                <li>• Optional workshop / audience interaction</li>
+                <li>• Dances choreographed for your wedding or event</li>
+                <li>• Semi-classical &amp; Kathak-based pieces</li>
+                <li>• Taught step by step, at your pace</li>
               </ul>
+
+              <div className="mt-5">
+                <Link
+                  href="/contact"
+                  className="block rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-center font-semibold text-white hover:bg-white/10 transition"
+                >
+                  Enquire About Choreography
+                </Link>
+              </div>
             </Card>
           </div>
         </section>

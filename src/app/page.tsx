@@ -12,7 +12,7 @@ import Reveal from "@/components/Reveal";
 
 const WHATSAPP_NUMBER = "17329551883";
 const whatsappLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-  "Hi! I'd like to enquire about Bijalsangkathak classes."
+  "Hi! I'd like to enquire about Bijal Sang Kathak classes."
 )}`;
 
 const BATCH_HIGHLIGHTS = [
@@ -28,7 +28,7 @@ const CREDENTIALS = [
   "Kathak Gold Medalist",
   "Disciple of the Jaipur Gharana Tradition",
   "Performed before Prime Minister Narendra Modi at the Kutch Rann Utsav",
-  "Honoured by Prime Minister Narendra Modi",
+  "Honored by Shri Narendra Modi (then Chief Minister of Gujarat)",
   "Featured Artist on Sony TV's Boogie Woogie Kids Championship",
 ];
 
@@ -86,8 +86,8 @@ export default function HomePage() {
   return (
     <main className="min-h-screen bg-neutral-950">
       <HeroCover
-        name="Bijalsangkathak"
-        subtitle="National Award-Winning International Kathak Performer & Academy"
+        name="Bijal Sang Kathak"
+        subtitle="National Award-Winning Kathak Artist & Academy"
         ctaHref="/about"
         ctaLabel="Know More"
         videoSrc="/videos/hero/cover.mp4"
@@ -164,7 +164,7 @@ export default function HomePage() {
       <section className="mx-auto max-w-6xl px-4 py-20 md:px-6">
         <div className="text-center">
           <p className="text-xs uppercase tracking-[0.3em] text-amber-200/80">
-            Why Bijalsangkathak
+            Why Bijal Sang Kathak
           </p>
           <h2 className="mt-3 font-serif text-3xl md:text-4xl">
             Classical Training, Personally Guided

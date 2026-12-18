@@ -5,11 +5,11 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "About Bijal",
   description:
-    "Meet Bijal Barot — National Balshree Award winner, Kathak Visharad trained in the Jaipur Gharana, and founder of Bijalsangkathak Academy.",
+    "Meet Bijal Barot — National Balshree Award winner, Kathak Visharad trained in the Jaipur Gharana, and founder of Bijal Sang Kathak Academy.",
 };
 
 const sidebarLinks = [
-  { href: "#about", label: "About Me" },
+  { href: "#about-me", label: "About Me" },
   { href: "#awards", label: "Awards" },
   { href: "#performances", label: "Performances" },
   { href: "#classes", label: "Classes & Programs" },
@@ -28,7 +28,7 @@ import {
 
 const WHATSAPP_NUMBER = "17329551883";
 const whatsappLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-  "Hi! I'd like to enquire about Bijalsangkathak classes."
+  "Hi! I'd like to enquire about Bijal Sang Kathak classes."
 )}`;
 
 
@@ -70,7 +70,7 @@ export default function AboutPage() {
   <div className="relative z-10 flex h-full items-end">
     <div className="mx-auto flex w-full max-w-6xl flex-col gap-4 px-4 pb-8 md:px-6">
       <p className="text-xs uppercase tracking-[0.25em] text-amber-200/80">
-        Bijalsangkathak
+        Bijal Sang Kathak
       </p>
       <h1 className="max-w-3xl font-serif text-3xl md:text-4xl lg:text-5xl">
         About Bijal – Founder &amp; Artistic Director
@@ -93,7 +93,7 @@ export default function AboutPage() {
           <div className="mb-6 flex items-center gap-3">
             <Image
               src="/logo.png"
-              alt="Bijalsangkathak logo"
+              alt="Bijal Sang Kathak logo"
               width={48}
               height={48}
               className="h-12 w-12 rounded-full border border-amber-200/80"
@@ -103,7 +103,7 @@ export default function AboutPage() {
                 Est. 2024
               </p>
               <p className="text-sm font-semibold">
-                Bijalsangkathak
+                Bijal Sang Kathak
               </p>
             </div>
           </div>
@@ -175,7 +175,7 @@ export default function AboutPage() {
         <span className="font-semibold">Nadiad Kala Ratna</span>, and several state
         and national accolades, Bijal is celebrated for her expressive stage
         presence and mastery of rhythm. Along with Kathak, she is an accomplished
-        folk dancer, performing at the Modi US event and showcasing Gujarat&apos;s
+        folk dancer, performing at the Modi &amp; US event (2024) and showcasing Gujarat&apos;s
         culture at the Kutch Rann Utsav in front of Prime Minister Narendra Modi.
       </p>
 
@@ -198,7 +198,7 @@ export default function AboutPage() {
 
           {/* AWARDS SECTION */}
 <section id="awards" className="space-y-4">
-  <h2 className="text-xl md:text-2xl font-semibold mb-2">Awards & Honours</h2>
+  <h2 className="text-xl md:text-2xl font-semibold mb-2">Awards &amp; Honors</h2>
 
   <div className="space-y-3">
     <h3 className="font-semibold text-neutral-100">National Recognition</h3>
@@ -323,7 +323,7 @@ export default function AboutPage() {
         Vibrant Navratri, Ahmedabad — performed Narmada Ashtakam before the
         Chief Minister.
       </li>
-      <li>Navratri Mahotsav, Ambaji Temple — Gujarat State programme.</li>
+      <li>Navratri Mahotsav, Ambaji Temple — Gujarat State program.</li>
       <li>
         Chhattisgarh Rajyotsav, Raipur — in the presence of Governor Smt.
         Anandiben Patel.
@@ -356,8 +356,8 @@ export default function AboutPage() {
         Rajasthan, and Chhattisgarh.
       </li>
       <li>
-        <span className="font-semibold">Vishnu Sahasranam Stotram</span> — 45
-        minute uninterrupted performance (rare feat).
+        <span className="font-semibold">Vishnu Sahasranam Stotram</span> — 45-minute
+        uninterrupted performance (rare feat).
       </li>
       <li>Samudra Manthan Nritya-Natika, Nadiad.</li>
       <li>Saraswati Stotram, National Youth Festival (Haryana).</li>
@@ -458,7 +458,7 @@ export default function AboutPage() {
     <li className="flex items-start gap-3">
       <Globe className="w-6 h-6 text-amber-300 flex-shrink-0" />
       <span className="text-neutral-200">
-        Online Kathak Classes for USA, UK & India based students
+        Online Kathak Classes for students in the USA, UK & India
       </span>
     </li>
 
@@ -487,7 +487,7 @@ export default function AboutPage() {
               Contact & Location
             </h2>
             <p>
-              Bijalsangkathak is based in{" "}
+              Bijal Sang Kathak is based in{" "}
               <span className="font-semibold">New Jersey, USA</span>, with
               in-person classes and online batches for students across the US
               and internationally.

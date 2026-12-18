@@ -23,8 +23,8 @@ type Props = {
  * dancer's head, hands and feet are never cut. Text never sits on top of the sharp video.
  */
 export default function HeroCover({
-  name = "Bijalsangkathak",
-  subtitle = "National Award-Winning International Kathak Performer & Academy",
+  name = "Bijal Sang Kathak",
+  subtitle = "National Award-Winning Kathak Artist & Academy",
   ctaHref = "/about",
   ctaLabel = "Know More",
   videoSrc,

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 const WHATSAPP_NUMBER = "17329551883";
 const whatsappLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-  "Hi! I'd like to enquire about Bijalsangkathak classes."
+  "Hi! I'd like to enquire about Bijal Sang Kathak classes."
 )}`;
 
 const BATCH_HIGHLIGHTS = [
@@ -29,7 +29,7 @@ export default function ClassesPage() {
         {/* Header */}
         <div className="mb-10">
           <p className="text-xs tracking-[0.25em] text-amber-200/70">
-            BIJALSANGKATHAK • CLASSES
+            BIJAL SANG KATHAK • CLASSES
           </p>
           <h1 className="mt-3 font-serif text-5xl leading-[1.05]">
             Online &amp; In-Person Kathak Classes
@@ -37,7 +37,7 @@ export default function ClassesPage() {
           <p className="mt-4 max-w-2xl text-sm leading-6 text-neutral-300">
             Beginner / Intermediate / Advanced batches. Join in-person in New
             Jersey, or online via Zoom from anywhere. If you miss an online
-            class, recording will be available for 7 days.
+            class, a recording will be available for 7 days.
           </p>
 
           {/* Highlight badges */}
@@ -59,7 +59,7 @@ export default function ClassesPage() {
               href="/register"
               className="inline-flex items-center justify-center rounded-full bg-amber-300 px-6 py-3 text-sm font-semibold text-neutral-900 transition hover:bg-amber-200"
             >
-              Book
+              Register
             </Link>
 
             <a
@@ -103,7 +103,7 @@ export default function ClassesPage() {
                   href="/register"
                   className="inline-flex items-center justify-center rounded-full bg-amber-300 px-6 py-3 text-sm font-semibold text-neutral-900 transition hover:bg-amber-200"
                 >
-                  Book
+                  Register
                 </Link>
               </div>
             </section>
@@ -118,6 +118,10 @@ export default function ClassesPage() {
             >
               <h3 className="font-serif text-2xl">How classes work</h3>
               <ul className="mt-4 space-y-3 text-sm text-neutral-200">
+                <li className="flex gap-3">
+                  <span className="mt-1 h-1.5 w-1.5 rounded-full bg-amber-300" />
+                  In-person classes in New Jersey
+                </li>
                 <li className="flex gap-3">
                   <span className="mt-1 h-1.5 w-1.5 rounded-full bg-amber-300" />
                   Online via Zoom
@@ -141,7 +145,7 @@ export default function ClassesPage() {
             <section className="rounded-2xl border border-white/10 bg-white/5 p-6">
               <h3 className="font-serif text-2xl">Quick action</h3>
               <p className="mt-3 text-sm leading-6 text-neutral-300">
-                Want us to contact you directly? Fill the booking form, or message
+                Want us to contact you directly? Fill out the registration form, or message
                 us on WhatsApp right now.
               </p>
 
@@ -150,7 +154,7 @@ export default function ClassesPage() {
                   href="/register"
                   className="inline-flex w-full items-center justify-center rounded-full bg-amber-300 px-6 py-3 text-sm font-semibold text-neutral-900 transition hover:bg-amber-200"
                 >
-                  Book
+                  Register
                 </Link>
                 <a
                   href={whatsappLink}
@@ -182,7 +186,7 @@ function BatchCard({ title }: { title: string }) {
           href="/register"
           className="inline-flex items-center justify-center rounded-full bg-amber-300 px-5 py-2.5 text-sm font-semibold text-neutral-900 transition hover:bg-amber-200"
         >
-          Book
+          Register
         </Link>
         <a
           href={whatsappLink}
