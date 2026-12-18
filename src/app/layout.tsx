@@ -15,7 +15,7 @@ const playfair = Playfair_Display({
 const SITE_TITLE = "Bijalsangkathak — Kathak Academy";
 const SITE_DESCRIPTION =
   "National award-winning Kathak performer and academy based in New Jersey, USA. In-person classes in NJ and online classes worldwide.";
-const OG_IMAGE = "/collage/b17.jpg";
+const OG_IMAGE = "/og-image.jpg";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://bijalsangnaach.vercel.app"),
@@ -32,9 +32,9 @@ export const metadata: Metadata = {
     images: [
       {
         url: OG_IMAGE,
-        width: 1100,
-        height: 1650,
-        alt: "Bijal Barot performing Kathak",
+        width: 1200,
+        height: 630,
+        alt: "Bijal Sang Kathak — Bijal Barot in a red Kathak costume",
       },
     ],
   },
