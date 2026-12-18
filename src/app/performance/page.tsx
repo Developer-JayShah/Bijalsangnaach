@@ -39,7 +39,7 @@ const performances: Performance[] = [
     description:
       "Bringing classical stories to life through abhinaya — from Krishna-Leela productions to dance-dramas on stages across India.",
     highlights: ["Abhinaya", "Dance-drama", "Storytelling"],
-    poster: "/collage/b14.jpeg",
+    poster: "/collage/b8.jpeg",
   },
 ];
 
