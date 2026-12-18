@@ -91,14 +91,16 @@ export default function AboutPage() {
         <aside className="w-full md:w-64 md:flex-shrink-0">
           {/* Logo + name */}
           <div className="mb-6 flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-full border border-amber-200/80 bg-black/80">
-              <span className="text-xl" aria-hidden="true">
-                💃
-              </span>
-            </div>
+            <Image
+              src="/logo.png"
+              alt="Bijalsangkathak logo"
+              width={48}
+              height={48}
+              className="h-12 w-12 rounded-full border border-amber-200/80"
+            />
             <div>
               <p className="text-xs uppercase tracking-[0.25em] text-amber-200/80">
-                SKK
+                Est. 2024
               </p>
               <p className="text-sm font-semibold">
                 Bijalsangkathak
