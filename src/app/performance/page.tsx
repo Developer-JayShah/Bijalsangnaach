@@ -6,7 +6,7 @@ import CoverVideo from "@/components/CoverVideo";
 export const metadata: Metadata = {
   title: "Performances",
   description:
-    "Watch Bijal Barot's Kathak performances — from national festivals in India to stages across the USA — and learn Kathak or wedding choreography with Bijal Sang Kathak.",
+    "Watch Bijal Barot's Kathak performances — from national festivals in India to stages across the USA — and learn Kathak or wedding choreography with Bijalsangkathak.",
 };
 
 type Performance = {
@@ -47,7 +47,7 @@ export default function PerformancesPage() {
   // ✅ MAIN HERO VIDEO (your current 1 video)
   // Put your current video file here:
   const heroVideoSrc = "/videos/performance-1.MP4";
-  const heroPoster = "/photos/performance-poster.jpg"; // video thumbnail
+  const heroPoster = "/photos/video-thumbnail.jpg"; // video thumbnail
 
   return (
     <main className="min-h-screen bg-neutral-950 text-neutral-100">
@@ -56,7 +56,7 @@ export default function PerformancesPage() {
         {/* HEADER */}
         <div className="mb-10">
           <p className="text-xs tracking-[0.25em] text-amber-200/80">
-            BIJAL SANG KATHAK • PERFORMANCES
+            BIJALSANGKATHAK • PERFORMANCES
           </p>
 
           <div className="mt-3 flex flex-col gap-5 md:flex-row md:items-end md:justify-between">

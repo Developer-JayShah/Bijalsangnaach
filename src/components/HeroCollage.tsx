@@ -18,7 +18,7 @@ type Props = {
 };
 
 export default function HeroCollage({
-  name = "Bijal Sang Kathak",
+  name = "Bijalsangkathak",
   subtitle = "National Award-Winning International Kathak Performer & Academy",
   ctaHref = "/about",
   ctaLabel = "Know More",
