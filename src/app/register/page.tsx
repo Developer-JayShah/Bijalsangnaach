@@ -334,12 +334,12 @@ Heard from: ${heardLine}`;
               }}
             >
               <Image
-                src="/photos/bijal-invite.jpg"
-                alt="Bijal Barot smiling and pointing, inviting you to join"
+                src="/photos/bijal-register.jpg"
+                alt="Bijal Barot dancing Kathak in a red lehenga"
                 fill
                 sizes="(min-width: 1024px) 360px, 100vw"
                 className="object-cover"
-                style={{ objectPosition: "center 20%" }}
+                style={{ objectPosition: "center 50%" }}
               />
             </div>
             <Card title="Need help?">
